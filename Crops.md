@@ -4,16 +4,16 @@ Drops 1-3 seeds and 1-2 tea leaves
 
 Pepper
 
-Drops ?? seeds and ?? peppers
+Drops 2-4 seeds and 2-4 peppers
 
 Soybean
 
-Drops ?? seeds/soybeans
+Drops 3-6 soybeans
 
 Rice
 
-Drops ?? seeds
+Drops 3-6 seeds
 
 Tomato
 
-Drops ?? seeds and ?? tomatoes
+Drops 1-4 seeds and 2-5 tomatoes
