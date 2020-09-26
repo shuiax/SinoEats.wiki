@@ -1,23 +1,23 @@
 ## Table of Contents
 - [Congee](#congee)
 - [Cup](#cup)
-- [Egg Fried Rice](#egg-rice)
+- [Egg Fried Rice](#egg-fried-rice)
 - [Mapo Tofu](#mapo-tofu)
 - [Porcelain](#porcelain)
 - [Porcelain Plate](#porcelain-plate)
 - [Rice](#rice)
-- [Sichuan Boiled Fish](#boiled-fish)
+- [Sichuan Boiled Fish](#sichuan-boiled-fish)
 - [Soymilk](#soymilk)
 - [Tea](#tea)
 - [Tofu](#tofu)
-- [Tomato and Egg Fried Rice](#tomato-egg-rice)
+- [Tomato and Egg Fried Rice](#tomato-and-egg-fried-rice)
 - [Tomato Soup](#tomato-soup)
 
 ### Congee
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/congeerecipe.JPG)
 ### Cup
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/cuprecipe.JPG)
-### Egg Rice
+### Egg Fried Rice
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/eggfriedricerecipe.JPG)
 ### Mapo Tofu
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/mapotofurecipe.JPG)
@@ -35,7 +35,7 @@
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tearecipe.JPG)
 ### Tofu
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tofurecipe.JPG)
-### Tomato Egg Rice
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tomatoandeggfriedrecipe.JPG)
+### Tomato and Egg Fried Rice
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tomatoeggfriedrecipe.JPG)
 ### Tomato Soup
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tomatosouprecipe.JPG)
