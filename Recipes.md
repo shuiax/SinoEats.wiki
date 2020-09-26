@@ -14,7 +14,7 @@
 - [Tomato Soup](#tomato-soup)
 
 ### Congee
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/congeerecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/congeerecipe.JPG" width="500">
 ### Cup
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/cuprecipe.JPG)
 ### Egg Fried Rice
