@@ -20,26 +20,35 @@
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/cuprecipe.JPG" width="400">
 
 ### Egg Fried Rice
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/eggfriedricerecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/eggfriedricerecipe.JPG" width="400">
+
 ### Mapo Tofu
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/mapotofurecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/mapotofurecipe.JPG" width="400">
+
 ### Porcelain
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/porcelainrecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/porcelainrecipe.JPG" width="300">
+
 ### Porcelain Plate
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/platerecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/platerecipe.JPG" width="400">
+
 ### Rice
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/ricerecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/ricerecipe.JPG" width="400"
+
 ### Sichuan Boiled Fish
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/sichuanboiledfishrecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/sichuanboiledfishrecipe.JPG" width="400"
 
 Both cooked cod and cooked salmon can be used
 ### Soymilk
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/soymilkrecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/soymilkrecipe.JPG" width="400"
+
 ### Tea
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tearecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/tearecipe.JPG" width="400"
+
 ### Tofu
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tofurecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/tofurecipe.JPG" width="400"
+
 ### Tomato and Egg Fried Rice
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tomatoandeggfriedricerecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/tomatoandeggfriedricerecipe.JPG" width="400"
+
 ### Tomato Soup
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tomatosouprecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/tomatosouprecipe.JPG" width="400"
