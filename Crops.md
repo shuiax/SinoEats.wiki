@@ -20,6 +20,7 @@ Drops 2-4 seeds and 2-4 peppers
 ### Soybean
 
 Drops 3-6 soybeans
+
 ![Pepper Stages](https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/soybeanstages.png)
 
 ### Rice
@@ -31,6 +32,5 @@ Drops 3-6 seeds
 ### Tomato
 
 Drops 1-4 seeds and 2-5 tomatoes
-
 
 ![Pepper Stages](https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomatostages.png)
