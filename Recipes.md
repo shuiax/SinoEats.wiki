@@ -36,6 +36,6 @@
 ### Tofu
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tofurecipe.JPG)
 ### Tomato and Egg Fried Rice
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tomatoeggfriedrecipe.JPG)
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tomatoandeggfriedricerecipe.JPG)
 ### Tomato Soup
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tomatosouprecipe.JPG)
