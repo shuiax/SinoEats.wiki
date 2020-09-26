@@ -29,6 +29,7 @@
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/ricerecipe.JPG)
 ### Sichuan Boiled Fish
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/sichuanboiledfishrecipe.JPG)
+Both cooked cod and cooked salmon can be used
 ### Soymilk
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/soymilkrecipe.JPG)
 ### Tea
