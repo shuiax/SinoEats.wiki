@@ -17,7 +17,8 @@
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/congeerecipe.JPG" width="300">
 
 ### Cup
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/cuprecipe.JPG)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/cuprecipe.JPG" width="400">
+
 ### Egg Fried Rice
 ![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/eggfriedricerecipe.JPG)
 ### Mapo Tofu
