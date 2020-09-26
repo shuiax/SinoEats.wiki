@@ -16,6 +16,7 @@ Drops 1-3 seeds and 1-2 tea leaves
 ### Pepper
 
 Drops 2-4 seeds and 2-4 peppers
+
 Upon consumption, status effect Speed II for 2 seconds
 
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/pepperstages.png" width="500">
