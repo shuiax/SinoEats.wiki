@@ -41,7 +41,7 @@ Drops 3-6 seeds
 
 Drops 1-4 seeds and 2-5 tomatoes
 
-Throw with **ctrl + right click**
+Throw tomato with **ctrl + right click**
 
 Upon consumption of tomato, restores 4 hunger points
 
