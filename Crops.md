@@ -10,6 +10,8 @@
 Drops 1-3 seeds and 1-2 tea leaves
 
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/teastages.png" width="500">
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tea_seeds.png" width="128">
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tea_leaf.png" width="128">
 
 ### Pepper
 
