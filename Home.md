@@ -13,8 +13,7 @@ New crops: tea, pepper, soybean, rice and tomato
 
 Some ingredients have special properties, like pepper than makes you run faster or tomato that can act as a throw-able weapon.
 
-<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/SinoEats.png" width="48">
-<img src="" width="256")
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/SinoEats.png" width="500">
 
 # Table of Contents
 - [Crops](./Crops)
