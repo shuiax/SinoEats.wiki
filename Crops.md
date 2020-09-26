@@ -17,7 +17,7 @@ Drops 1-3 seeds and 1-2 tea leaves
 
 Drops 2-4 seeds and 2-4 peppers
 
-Upon consumption, gives status effect Speed II for 2 seconds
+Upon consumption of pepper, gives status effect Speed II for 2 seconds and restores 1 hunger point
 
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/pepperstages.png" width="500">
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/pepper_seeds.png" width="128">
@@ -40,7 +40,10 @@ Drops 3-6 seeds
 ### Tomato
 
 Drops 1-4 seeds and 2-5 tomatoes
+
 Throw with **ctrl + right click**
+
+Upon consumption of tomato, restores 4 hunger points
 
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomatostages.png" width="500">
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato_seeds.png" width="128">
