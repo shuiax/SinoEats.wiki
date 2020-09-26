@@ -1,7 +1,7 @@
 Welcome to the SinoEats wiki!
 
 # Table of Contents
-- [Crops](#crops)
+- [Crops](#https://github.com/shuiax/SinoEats/wiki/Crops)
 - [Recipes](#recipes)
 - [World Generation](#world-generation)
 - [Controls](#controls)
