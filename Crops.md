@@ -9,29 +9,28 @@
 
 Drops 1-3 seeds and 1-2 tea leaves
 
-![](https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/teastages.png | width=100)
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/teastages.png" width="500">
 
 ### Pepper
 
 Drops 2-4 seeds and 2-4 peppers
 
-![](https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/pepperstages.png)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/pepperstages.png" width="500">
 
 ### Soybean
 
 Drops 3-6 soybeans
 
-![](https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/soybeanstages.png)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/soybeanstages.png" width="500">
 
 ### Rice
 
 Drops 3-6 seeds
 
-![](https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/ricestages.png)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/ricestages.png" width="500">
 
 ### Tomato
 
 Drops 1-4 seeds and 2-5 tomatoes
 
-![](https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomatostages.png)
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomatostages.png" width="500">
