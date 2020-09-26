@@ -33,12 +33,12 @@ Drops 3-6 soybeans
 Drops 3-6 seeds
 
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/ricestages.png" width="500">
-<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/rice_seeds.png" width="500">
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/rice_seeds.png" width="128">
 
 ### Tomato
 
 Drops 1-4 seeds and 2-5 tomatoes
 
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomatostages.png" width="500">
-<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato_seeds.png" width="500">
-<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="500">
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato_seeds.png" width="128">
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="128">
