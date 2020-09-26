@@ -2,6 +2,8 @@ Welcome to the SinoEats wiki!
 
 Feel free to use the table of contents below or use the sidebar to access the different pages.
 
+---
+
 The SinoEats Mod adds placeable Chinese-themed food into the game.
 
 Simply shift + right click your food to place. 
