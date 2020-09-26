@@ -37,8 +37,6 @@ Restores 8 hunger and has saturation of 6
 ### Porcelain Plate
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/platerecipe.JPG" width="400">
 
-Restores 6 hunger and has saturation of 8
-
 ### Rice
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/ricerecipe.JPG" width="400">
 
@@ -47,14 +45,16 @@ Restores 6 hunger and has saturation of 8
 ### Sichuan Boiled Fish
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/sichuanboiledfishrecipe.JPG" width="400">
 
-Both cooked cod and cooked salmon can be used
-
 Restores 8 hunger and has saturation of 6
+
+Both cooked cod and cooked salmon can be used
 
 ### Soymilk
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/soymilkrecipe.JPG" width="400">
 
-Restores 6 hunger and has saturation of 8
+Restores 3 hunger and has saturation of 7
+
+Neutralizes the effects of Nausea, Hunger, Strength and Speed
 
 ### Tea
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/tearecipe.JPG" width="400">
@@ -66,9 +66,7 @@ Neutralizes the effects of Slowness, Resistance, Absorption, Poison, Strength an
 ### Tofu
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/tofurecipe.JPG" width="400">
 
-Restores 3 hunger and has saturation of 7
-
-Neutralizes the effects of Nausea, Hunger, Strength and Speed
+Restores 4 hunger and has saturation of 3
 
 ### Tomato and Egg Fried Rice
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/tomatoandeggfriedricerecipe.JPG" width="400">
