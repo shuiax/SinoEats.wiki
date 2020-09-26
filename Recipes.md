@@ -14,6 +14,7 @@
 - [Tomato Soup](#tomato-soup)
 
 ### Boiled Fish
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/sichuanboiledfishrecipe.JPG)
 ### Congee
 ### Cup
 ### Egg Rice
