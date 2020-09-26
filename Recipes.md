@@ -1,29 +1,41 @@
 ## Table of Contents
-- [Boiled Fish](#boiled-fish)
 - [Congee](#congee)
 - [Cup](#cup)
-- [Egg Rice](#egg-rice)
+- [Egg Fried Rice](#egg-rice)
 - [Mapo Tofu](#mapo-tofu)
 - [Porcelain](#porcelain)
 - [Porcelain Plate](#porcelain-plate)
 - [Rice](#rice)
+- [Sichuan Boiled Fish](#boiled-fish)
 - [Soymilk](#soymilk)
 - [Tea](#tea)
 - [Tofu](#tofu)
-- [Tomato Egg Rice](#tomato-egg-rice)
+- [Tomato and Egg Fried Rice](#tomato-egg-rice)
 - [Tomato Soup](#tomato-soup)
 
-### Boiled Fish
-![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/sichuanboiledfishrecipe.JPG)
 ### Congee
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/congeerecipe.JPG)
 ### Cup
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/cuprecipe.JPG)
 ### Egg Rice
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/eggfriedricerecipe.JPG)
 ### Mapo Tofu
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/mapotofurecipe.JPG)
 ### Porcelain
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/porcelainrecipe.JPG)
 ### Porcelain Plate
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/platerecipe.JPG)
 ### Rice
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/ricerecipe.JPG)
+### Sichuan Boiled Fish
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/sichuanboiledfishrecipe.JPG)
 ### Soymilk
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/soymilkrecipe.JPG)
 ### Tea
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tearecipe.JPG)
 ### Tofu
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tofurecipe.JPG)
 ### Tomato Egg Rice
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tomatoandeggfriedrecipe.JPG)
 ### Tomato Soup
+![](https://github.com/shuiax/SinoEats/blob/master/images/recipes/tomatosouprecipe.JPG)
