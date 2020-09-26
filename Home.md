@@ -1,6 +1,6 @@
 Welcome to the SinoEats wiki!
 
-Feel free to use the table of contents below or use the sidebar to access the different pages.
+Feel free to use the table of contents below or use the sidebar to the right to access the different pages.
 
 ---
 
