@@ -5,7 +5,7 @@
 | Mapo Tofu| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|8|6.0|None|Crafting|
 | Pepper| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/pepper.png" width="32">|1|0.2|Speed II for 2 seconds|Crops|
 | Rice| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipe/pepper.png" width="32">|5|6.0|None|Crafting|
-| Sichuan Boiled Fish| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|8|6.0|None|Crafting|
+| Sichuan Boiled Fish| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/src/main/resources/assets/sinoeats/textures/items/boiled_fish.png" width="32">|8|6.0|None|Crafting|
 | Soymilk| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipe/pepper.png" width="32">|3|7.0|Removes Nausea, Hunger, Strength, and Speed status effects|Crafting|
 | Tea| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|2|7.0|Removes Slowness, Resistance, Absorption, Poison, Strength, Speed status effects|Crafting|
 | Tofu| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|4|3.0|None|Crafting|
