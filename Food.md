@@ -1,4 +1,15 @@
 | Name| Icon| Food points| Saturation restored| Effect(s)| Source(s)|
 | --- | --- | ---------- | ------------------ | -------- | -------- |
-| Pepper| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/pepper.png" width="32"> | 1|0.2|Speed II for 2 seconds|Crops|
-| git diff | Show file differences that haven't been staged |
+| Congee| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|6|8.0|None|Crafting|
+| Egg Fried Rice| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|7|6.0|None|Crafting|
+| Mapo Tofu| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|8|6.0|None|Crafting|
+| Pepper| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/pepper.png" width="32">|1|0.2|Speed II for 2 seconds|Crops|
+| Rice| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipe/pepper.png" width="32">|5|6.0|None|Crafting|
+| Sichuan Boiled Fish| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|8|6.0|None|Crafting|
+| Soymilk| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipe/pepper.png" width="32">|3|7.0|Removes Nausea, Hunger, Strength, and Speed status effects|Crafting|
+| Tea| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|2|7.0|Removes Slowness, Resistance, Absorption, Poison, Strength, Speed status effects|Crafting|
+| Tofu| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|4|3.0|None|Crafting|
+| Tomato| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|4|3.0|None|Crops|
+| Tomato and Egg Fried Rice| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|8|6.0|None|Crafting|
+| Tomato Soup| <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/crops/tomato.png" width="32">|6|4.0|None|Crafting|
+
