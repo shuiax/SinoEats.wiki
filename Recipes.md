@@ -40,7 +40,7 @@ Restores 8 hunger and has saturation of 6
 ### Rice
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/ricerecipe.JPG" width="400">
 
-Restores 6 hunger and has saturation of 8
+Restores 5 hunger and has saturation of 6
 
 ### Sichuan Boiled Fish
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/recipes/sichuanboiledfishrecipe.JPG" width="400">
