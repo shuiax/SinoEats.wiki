@@ -14,3 +14,5 @@ Note: Containers and ingredients (like fruits) cannot be placed.
 Some ingredients have special properties, like pepper that makes you run faster or tomato that can act as a throw-able weapon.
 
 <img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/SinoEats.png" width="500">
+
+<img src="https://raw.githubusercontent.com/shuiax/SinoEats/master/images/sinoeatsdemo.png" width="500">
